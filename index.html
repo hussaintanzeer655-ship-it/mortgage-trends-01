@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mortgage Trends Overview</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Mortgage Trends</h1>
+    <p class="tag">Live rates and visual trends</p>
+  </header>
+  <main class="container">
+    <section class="card">
+      <h2>Current Rates</h2>
+      <div id="rates" class="rates">
+        <div class="rate"><span class="label">30‑yr fixed</span><span id="yr30" class="value">Loading</span></div>
+        <div class="rate"><span class="label">15‑yr fixed</span><span id="yr15" class="value">Loading</span></div>
+        <div class="rate"><span class="label">5/1 ARM</span><span id="arm5" class="value">Loading</span></div>
+      </div>
+    </section>
+    <section class="card chart">
+      <h2>Rate Trend (past 30 days)</h2>
+      <svg id="chart" viewBox="0 0 600 180" width="100%" height="180" aria-label="Rate trend chart"></svg>
+      <div class="controls">
+        <label>Data points: <input id="points" type="range" min="10" max="60" value="30"/></label>
+        <button id="refresh">Refresh</button>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
